@@ -1,6 +1,6 @@
 # Rest in Peace Brother Dawud Alston
 
-**Click on the rasist.** 
+**Click on the racist.** 
 
 Milwaukee Shooter Meme
 
