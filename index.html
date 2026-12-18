@@ -12,7 +12,7 @@
 
   <!-- Mobile Browser UI & Color Scheme -->
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
 
   <!-- Open Graph / Social Sharing -->
@@ -21,26 +21,25 @@
   <meta property="og:type" content="website">
 
   <!-- Icons & Stylesheet -->
-	<link rel="icon" type="image/x-icon" href=".favicon/favicon.ico">
-	<link rel="icon" type="image/png" sizes="16x16" href=".favicon/favicon-16x16.png">
-	<link rel="icon" type="image/png" sizes="32x32" href=".favicon/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="48x48" href=".favicon/favicon-48x48.png">
-	<link rel="manifest" href=".favicon/manifest.webmanifest" crossOrigin="use-credentials">
+	<link rel="icon" type="image/x-icon" href="./favicon/favicon.ico">
+	<link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="48x48" href="./favicon/favicon-48x48.png">
+	<link rel="manifest" href="./favicon/manifest.webmanifest" crossOrigin="use-credentials">
 	<meta name="mobile-web-app-capable" content="yes">
-	<meta name="theme-color" content="#fff">
-	<meta name="application-name" content="Image to Favicon From Poper">
-	<link rel="apple-touch-icon" sizes="180x180" href=".favicon/apple-touch-icon-180x180.png">
+	<meta name="application-name" content="Milwaukee Shooter Meme">
+	<link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon-180x180.png">
 	<meta name="apple-mobile-web-app-capable" content="yes">
 	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-	<meta name="apple-mobile-web-app-title" content="Image to Favicon From Poper">
+	<meta name="apple-mobile-web-app-title" content="Milwaukee Shooter Meme">
   <style>
 		#main-content, header{font: bold 1rem/1.6 Arial, sans-serif;
 						text-align: center;}
-		img {max-width: 33vw;
-				max-height: 40vh;
-			margin:auto;}
+		img {	max-width: 90vw; object-fit: contain; height: 50vh; margin:auto;}
 		img:not(.hide) { cursor: url('arrowfarcursor.png'), pointer;}
-		#imgContainer {width: 100%; text-align: center;}
+		ul{list-style: none; padding: 0;}
+		li{margin: 2rem;}
+		#imgContainer {width: auto; margin:auto; text-align: center; display: inline-block}
 		.hide {visibility: hidden; width: 0;}
 		.red{color: red}
 </style>
@@ -56,19 +55,27 @@
     <p class="red">Sad Chud \ Fatigue Chud.</p>
 	<h2>&#8595;Click on The Loser&#8595;</h2>
 	<div id='imgContainer'>
-		<img src='./Kaiden_Fitterer.jpg' class='hide'/>
-		<img src='./Kaiden_Fitterer.webp' />
+		<img src='./Kaiden_Fitterer.jpg' alt="Kaiden Fitterer" class='hide'/>
+		<img src='./Kaiden_Fitterer.webp' alt="Kaiden Fitterer"/>
 		<audio id="awah" src='auuggghhh.mp3' preload="auto"></audio>
 	</div>
-	<h2>Important Links</h2>
-	<a href="./auuggghhh_resources.rar" download="auuggghhh_resources.rar">Download Meme Resources </a>
-	<br />
-	<br />
-	<a href='https://www.ismonline.org/' target="_blank">Islamic Society of Milwaukee</a>
-	<br />
-	<br />
-	<a href='https://www.jsonline.com/story/news/local/milwaukee/2026/12/14/donations-for-family-of-mosque-victim-reach-350000-keep-rising/93222021007/'
-	target="_blank">Fundraiser for family of brother Dawud Alston</a>
+	<nav>
+		<h2>Important Links</h2>
+		<ul>
+		<li>
+			<a href="./auuggghhh_resources.rar" download="auuggghhh_resources.rar">Download Meme Resources </a>
+		</li>
+		<li>
+			<a href='https://www.ismonline.org/' target="_blank" rel="noopener noreferrer">Islamic Society of Milwaukee</a>
+		</li>
+		<li>
+			<a href='https://www.jsonline.com/story/news/local/milwaukee/2026/12/14/donations-for-family-of-mosque-victim-reach-350000-keep-rising/93222021007/'
+	target="_blank" rel="noopener noreferrer">Fundraiser for family of brother Dawud Alston</a>
+		</li>
+		</ul>
+
+	</nav>
+	
   </main>
 
   
@@ -79,13 +86,15 @@
 		document.querySelectorAll('img').forEach(elem => {elem.classList.toggle('hide')});
 		}
 		const playAwah = () => {
-		   document.getElementById('awah').play();
+		const awah = document.getElementById('awah');
+		awah.currentTime = 0;
+		awah.play();
 		}
 		const handleClick = async (e) =>{
 			document.getElementById('imgContainer').style.pointerEvents = 'none';	
 			toggleImgClasses();
 			playAwah();
-			await delay(2000);
+			await delay(2200);
 			toggleImgClasses();
 			document.getElementById('imgContainer').style.pointerEvents = 'auto';	
 		}
